@@ -1,8 +1,8 @@
-# Connecting to Aulë
+# Connecting to Aüle
 
 ## The MCP server
 
-Aulë's own binary serves MCP (`aule mcp`):
+Aüle's own binary serves MCP (`aule mcp`):
 
 | OS | Binary |
 | --- | --- |
@@ -10,10 +10,10 @@ Aulë's own binary serves MCP (`aule mcp`):
 | Windows | `%LOCALAPPDATA%\Aule\aule.exe` |
 | Linux | `~/.local/bin/aule` (or `/usr/bin/aule` from the `.deb`) |
 
-Not there: ask the person to install Aulë. Then add the server and restart the session:
+Not there: ask the person to install Aüle. Then add the server and restart the session:
 `claude mcp add aule -- <binary> mcp` or `codex mcp add aule -- <binary> mcp`.
 
-Without MCP the CLI does the same (it starts Aulë if needed): `echo '<json input>' | <binary> call <tool> -`;
+Without MCP the CLI does the same (it starts Aüle if needed): `echo '<json input>' | <binary> call <tool> -`;
 `<binary> commands` lists every tool.
 
 ## The panels
@@ -21,8 +21,8 @@ Without MCP the CLI does the same (it starts Aulë if needed): `echo '<json inpu
 Adobe's apps run on macOS and Windows. When `adobe_status` doesn't show your app as `connected: true`:
 
 1. `adobe_install {apps: ["<app>"]}` once; its `next` says what the person does for each app.
-2. The person restarts the app and opens the panel, with Aulë running: After Effects and Illustrator
-   **Window → Extensions → Aulë**; Photoshop **Plugins → Aulë**; Premiere **Window → UXP Plugins → Aulë**.
+2. The person restarts the app and opens the panel, with Aüle running: After Effects and Illustrator
+   **Window → Extensions → Aüle**; Photoshop **Plugins → Aüle**; Premiere **Window → UXP Plugins → Aüle**.
 3. `adobe_status` again until the app is connected.
 
 The panels are unsigned for now: say so. After Effects and Illustrator need Adobe's CEP debug mode, which

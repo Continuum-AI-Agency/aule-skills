@@ -2,12 +2,12 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aule",
   "version": "0.3.0",
-  "description": "Drive After Effects, Photoshop, Illustrator and Premiere Pro from your agent through Aulë, then forge the work into Continuum templates and render their variants in the cloud.",
+  "description": "Drive After Effects, Photoshop, Illustrator and Premiere Pro from your agent through Aüle, then forge the work into Continuum templates and render their variants in the cloud.",
   "author": {
     "name": "Continuum",
     "url": "https://trycontinuum.ai"
   },
-  "homepage": "https://github.com/Continuum-AI-Agency/aule-skills",
+  "homepage": "https://aule.trycontinuum.ai/docs/agents",
   "repository": "https://github.com/Continuum-AI-Agency/aule-skills",
   "keywords": [
     "after-effects",
@@ -23,7 +23,7 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Aulë for Adobe",
+        "displayName": "Aüle for Adobe",
         "shortDescription": "Edit in your Adobe apps, render variants at scale",
         "developerName": "Continuum",
         "category": "Creativity",
@@ -31,7 +31,7 @@
           "Read",
           "Write"
         ],
-        "websiteURL": "https://trycontinuum.ai",
+        "websiteURL": "https://aule.trycontinuum.ai/",
         "defaultPrompt": [
           "Use $aule-adobe to build a 1080x1920 RENDER lower-third in After Effects with name and title fields, then render 3 proofs"
         ]

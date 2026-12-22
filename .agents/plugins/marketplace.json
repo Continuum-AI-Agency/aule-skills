@@ -1,6 +1,6 @@
 {
   "name": "aule",
-  "interface": { "displayName": "Aulë" },
+  "interface": { "displayName": "Aüle" },
   "plugins": [
     {
       "name": "aule",

@@ -1,11 +1,11 @@
 ---
 name: aule-adobe
-description: Script the person's open After Effects, Photoshop, Illustrator or Premiere Pro document through Aulë (adobe_run, adobe_frame, adobe_send), make it Forge-ready, and render its variants in the Continuum cloud. Use when asked to build or change one of these files, turn it into a template, or render versions of it; not for general Adobe how-to questions.
+description: Script the person's open After Effects, Photoshop, Illustrator or Premiere Pro document through Aüle (adobe_run, adobe_frame, adobe_send), make it Forge-ready, and render its variants in the Continuum cloud. Use when asked to build or change one of these files, turn it into a template, or render versions of it; not for general Adobe how-to questions.
 ---
 
-# Aulë for Adobe
+# Aüle for Adobe
 
-Aulë's panel in each Adobe app runs your scripts in the open document. `adobe_send` brings the work into Aulë, Forge
+Aüle's panel in each Adobe app runs your scripts in the open document. `adobe_send` brings the work into Aüle, Forge
 makes it a template, and the Continuum cloud renders the variants (Photoshop, Illustrator and Premiere work is rebuilt
 there as an After Effects template). Nothing delivered is rendered on this computer.
 
@@ -15,7 +15,7 @@ the person) and, when there is more to do, `next`: the exact call to make.
 
 ## 1. Connect
 
-1. The tools come from the MCP server `aule` (names may carry a prefix such as `mcp__aule__`). Missing, or Aulë not
+1. The tools come from the MCP server `aule` (names may carry a prefix such as `mcp__aule__`). Missing, or Aüle not
    installed: [references/connect.md](references/connect.md).
 2. `auth_status`. Not signed in to Continuum: `auth_sign_in` opens the person's browser; they finish it.
 3. `adobe_status` lists the apps with `connected: true` and the selected `brandId`.
@@ -55,12 +55,12 @@ Every answer and what to do next: [references/scale.md](references/scale.md).
 
 1. `adobe_send {app}`. Tell the person its `message`, any `skipped` media and `fonts.left`.
    - `outcome: "named"`: a template already has this name. Ask, then `adobe_send {app, sameName: "revision" | "new"}`.
-   - `outcome: "same"`: it is already in Aulë as it is.
+   - `outcome: "same"`: it is already in Aüle as it is.
    - `state: "forge_queued"`: go on. Any other `state`: do what `next` says.
    - An error: tell the person its message, and check `adobe_status` before trying again.
 2. `library_wait {brandId, assetIds: [assetId], until: "review"}`. A run with questions: `library_run {brandId,
    assetId}`, then `library_forge {brandId, assetId, action: "decisions", …}`.
-3. Publishing is the person's call: they promote it in Aulë, or ask you to (`library_forge {…, action: "promote"}`).
+3. Publishing is the person's call: they promote it in Aüle, or ask you to (`library_forge {…, action: "promote"}`).
 4. Proofs: 2–3 rows through `render_batch_preflight` → `render_batch_submit` → `render_wait` (scale.md §4). Submit
    only when every row is `READY`. Show the outputs; run the full batch (≤ 50 rows each) only when the person agrees.
 
