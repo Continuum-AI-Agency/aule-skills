@@ -4,7 +4,7 @@
 `premierepro` (the UXP module), `uxp`, `project` (the open project, or null) and `edit(build)`.
 
 Premiere changes things through **actions**: read with `await` first, then call `edit` **once** with a synchronous
-`build(project)` that creates and returns the actions. Aulë applies them as one transaction — **one undo step** named by
+`build(project)` that creates and returns the actions. Aüle applies them as one transaction — **one undo step** named by
 your label.
 
 ```js

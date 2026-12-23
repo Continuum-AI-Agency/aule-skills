@@ -1,16 +1,16 @@
 {
   "name": "aule",
   "version": "0.3.0",
-  "description": "Drive After Effects, Photoshop, Illustrator and Premiere Pro from your agent through Aulë, then forge the work into Continuum templates and render their variants in the cloud.",
+  "description": "Drive After Effects, Photoshop, Illustrator and Premiere Pro from your agent through Aüle, then forge the work into Continuum templates and render their variants in the cloud.",
   "author": {
     "name": "Continuum"
   },
-  "homepage": "https://github.com/Continuum-AI-Agency/aule-skills",
+  "homepage": "https://aule.trycontinuum.ai/docs/agents",
   "userConfig": {
     "aule_binary": {
       "type": "file",
-      "title": "Aulë binary",
-      "description": "Aulë's app binary, which serves MCP. macOS: /Applications/Aule.app/Contents/MacOS/aule; Windows: %LOCALAPPDATA%\\Aule\\aule.exe; Linux: ~/.local/bin/aule",
+      "title": "Aüle binary",
+      "description": "Aüle's app binary, which serves MCP. macOS: /Applications/Aule.app/Contents/MacOS/aule; Windows: %LOCALAPPDATA%\\Aule\\aule.exe; Linux: ~/.local/bin/aule",
       "default": "/Applications/Aule.app/Contents/MacOS/aule"
     }
   }

@@ -17,7 +17,7 @@ other helper you need in the script that uses it.
 
 - `var` only: no `let`, `const`, arrow functions, template literals, classes, destructuring, spread, `for…of`.
 - No `Array.prototype.forEach / map / filter / indexOf`, no `Object.keys`, no `String.prototype.trim`. Write loops.
-- `JSON.stringify` / `JSON.parse` are available (Aulë adds them when After Effects lacks them).
+- `JSON.stringify` / `JSON.parse` are available (Aüle adds them when After Effects lacks them).
 - Collections are **1-based**: `app.project.item(1)`, `comp.layer(1)`, `prop.keyValue(1)`.
 - Colours are `[r, g, b]` (text) or `[r, g, b, a]` (shapes, effects), each 0–1.
 - Times are seconds; `comp.frameDuration` is one frame.
